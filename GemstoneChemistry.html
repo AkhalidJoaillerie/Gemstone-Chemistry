@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemstone Chemistry Overview | Bvlgari Luxury Style</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter (Sans) for body, Playfair Display (Serif) for headings, and IBM Plex Serif for formulas -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@400;700&family=IBM+Plex+Serif:wght@500;700&display=swap');
+        
+        /* Define luxury colors */
+        .color-dark-bg { background-color: #111111; } /* Near-Black for elegance */
+        .color-light-text { color: #ffffff; } /* Pure White text */
+        .color-gold-accent { color: #B89A6A; } /* Bright, reflective gold accent */
+        .color-divider { border-color: #2e2e2e; } /* Subtle, dark divider */
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111111;
+            color: #ffffff;
+        }
+
+        /* Styling for the main header (Serif) */
+        .luxury-heading {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 0.15em; /* Increased tracking for high-end look */
+            font-weight: 400; /* Less heavy for a classic serif feel */
+            font-size: 2.8rem; /* Larger size */
+            text-transform: uppercase;
+        }
+        
+        /* Custom style for chemical formulas: Luxurious and Scientific Serif (IBM Plex Serif) */
+        .formula-text {
+            /* Switched to IBM Plex Serif: clean, highly readable, and professional */
+            font-family: 'IBM Plex Serif', serif; 
+            font-weight: 700; /* Bold for scientific emphasis */
+            font-style: italic; /* Added italic for extra distinction and elegance */
+            font-size: 1.1rem; 
+            color: #ffffff; 
+            text-align: center;
+        }
+
+        /* Styling for the table rows to apply the dark divider line and EXTREMELY generous padding */
+        .table-row-item {
+            border-bottom: 1px solid #2e2e2e; /* Subtle dark divider line */
+            padding-top: 2.5rem; /* Massive top padding */
+            padding-bottom: 2.5rem; /* Massive bottom padding */
+            display: grid;
+            grid-template-columns: 1.2fr 1fr 1fr 2fr; /* Adjusted column width for readability */
+            gap: 2rem; 
+            text-align: left;
+        }
+
+        /* Ensure the main table container has full width on mobile but a max width on desktop */
+        .table-container {
+            max-width: 1400px; 
+            padding: 4rem 0; /* Huge vertical padding */
+        }
+
+        /* Responsive grid adjustments */
+        @media (max-width: 768px) {
+            .table-row-item {
+                grid-template-columns: 1fr;
+                padding-left: 1rem;
+                padding-right: 1rem;
+                padding-top: 1.5rem;
+                padding-bottom: 1.5rem;
+                gap: 0.5rem;
+            }
+            .header-row {
+                display: none; 
+            }
+            .cell-gemstone, .cell-formula, .cell-group, .cell-notes {
+                display: block;
+                padding: 0.5rem 0;
+            }
+            /* Styling the mobile labels with the gold accent */
+            .cell-gemstone::before, .cell-formula::before, .cell-group::before, .cell-notes::before { 
+                font-weight: 700; 
+                text-transform: uppercase;
+                font-size: 0.75rem;
+                display: block;
+                margin-bottom: 0.25rem;
+                letter-spacing: 0.1em;
+                color: #B89A6A; /* Gold Accent */
+            }
+
+            .cell-gemstone {
+                padding-top: 0;
+                font-size: 1.4rem;
+                font-family: 'Playfair Display', serif; /* Use serif on mobile too for headline */
+                font-weight: 700;
+                letter-spacing: 0.1em;
+            }
+
+            .cell-formula {
+                 text-align: left;
+            }
+        }
+    </style>
+</head>
+<body class="p-4 md:p-12 color-dark-bg">
+    <div class="table-container mx-auto">
+        <!-- Main Heading - Serif Font, Gold Accent Divider -->
+        <h1 class="luxury-heading color-gold-accent mb-6 text-center mx-auto">Gemstone Chemistry Overview</h1>
+        
+        <!-- Header Row (Hidden on small mobile) -->
+        <div class="header-row table-row-item text-sm font-bold uppercase color-gold-accent tracking-widest">
+            <div class="pt-2">Gemstone</div>
+            <div class="pt-2 text-center">Chemical Formula</div>
+            <div class="pt-2">Mineral Group</div>
+            <div class="pt-2">Chemical Structure Notes</div>
+        </div>
+        
+        <div class="divide-y divide-gray-200">
+            <!-- Diamond Row -->
+            <div class="table-row-item hover:bg-gray-800 transition duration-300">
+                <div class="cell-gemstone font-bold color-light-text text-lg">Diamond</div>
+                <div class="cell-formula formula-text"><div class="mx-auto md:mx-0">C (Pure Carbon)</div></div>
+                <div class="cell-group color-light-text text-sm font-light uppercase tracking-wider">Native Elements</div>
+                <div class="cell-notes color-light-text text-sm font-light">Formed by a pure carbon lattice in a cubic crystal system, with each C atom covalently bonded to four neighbors. This structure gives diamond its supreme hardness (10 on the Mohs scale). Impurities like Nitrogen (yellow) or Boron (blue) cause color.</div>
+            </div>
+
+            <!-- Ruby Row -->
+            <div class="table-row-item hover:bg-gray-800 transition duration-300">
+                <div class="cell-gemstone font-bold color-light-text text-lg">Ruby</div>
+                <div class="cell-formula formula-text"><div class="mx-auto md:mx-0">Al₂O₃</div></div>
+                <div class="cell-group color-light-text text-sm font-light uppercase tracking-wider">Corundum</div>
+                <div class="cell-notes color-light-text text-sm font-light">Aluminum oxide, trigonal crystal structure. Brilliant red color from trace Chromium (Cr<sup>3+</sup>) ions substituting for Aluminum (Al<sup>3+</sup>) in the lattice.</div>
+            </div>
+
+            <!-- Sapphire Row -->
+            <div class="table-row-item hover:bg-gray-800 transition duration-300">
+                <div class="cell-gemstone font-bold color-light-text text-lg">Sapphire</div>
+                <div class="cell-formula formula-text"><div class="mx-auto md:mx-0">Al₂O₃</div></div>
+                <div class="cell-group color-light-text text-sm font-light uppercase tracking-wider">Corundum</div>
+                <div class="cell-notes color-light-text text-sm font-light">Chemically identical to Ruby (Al₂O₃). Colors (except red) from different trace elements: Blue from Iron (Fe) and Titanium (Ti). Other elements create violet, yellow, and green varieties.</div>
+            </div>
+
+            <!-- Emerald Row -->
+            <div class="table-row-item hover:bg-gray-800 transition duration-300">
+                <div class="cell-gemstone font-bold color-light-text text-lg">Emerald</div>
+                <div class="cell-formula formula-text"><div class="mx-auto md:mx-0">Be₃Al₂(SiO₃)₆</div></div>
+                <div class="cell-group color-light-text text-sm font-light uppercase tracking-wider">Beryl</div>
+                <div class="cell-notes color-light-text text-sm font-light">A Beryllium Aluminum Cyclosilicate. Intense green color from trace Chromium (Cr) or sometimes Vanadium (V) replacing Aluminum in the ring-like silicate structure.</div>
+            </div>
+            
+            <!-- Amethyst Row -->
+            <div class="table-row-item hover:bg-gray-800 transition duration-300">
+                <div class="cell-gemstone font-bold color-light-text text-lg">Amethyst</div>
+                <div class="cell-formula formula-text"><div class="mx-auto md:mx-0">SiO₂</div></div>
+                <div class="cell-group color-light-text text-sm font-light uppercase tracking-wider">Quartz</div>
+                <div class="cell-notes color-light-text text-sm font-light">Silicon Dioxide (SiO₂) quartz variety. Purple color from Iron (Fe<sup>3+</sup>) impurities within the crystal structure, exposed to natural irradiation.</div>
+            </div>
+
+            <!-- Topaz Row -->
+            <div class="table-row-item hover:bg-gray-800 transition duration-300">
+                <div class="cell-gemstone font-bold color-light-text text-lg">Topaz</div>
+                <div class="cell-formula formula-text"><div class="mx-auto md:mx-0">Al₂SiO₄(F, OH)₂</div></div>
+                <div class="cell-group color-light-text text-sm font-light uppercase tracking-wider">Silicate</div>
+                <div class="cell-notes color-light-text text-sm font-light">Aluminosilicate containing Fluorine (F) and/or Hydroxide (OH) groups. Pure Topaz is colorless. Colors (blue, yellow, pink) caused by atomic imperfections or specific trace elements.</div>
+            </div>
+
+            <!-- Peridot Row -->
+            <div class="table-row-item hover:bg-gray-800 transition duration-300">
+                <div class="cell-gemstone font-bold color-light-text text-lg">Peridot</div>
+                <div class="cell-formula formula-text"><div class="mx-auto md:mx-0">(Mg, Fe)₂SiO₄</div></div>
+                <div class="cell-group color-light-text text-sm font-light uppercase tracking-wider">Olivine</div>
+                <div class="cell-notes color-light-text text-sm font-light">Magnesium Iron Silicate. Distinct olive-green color is intrinsic to the gem, caused by Iron (Fe) in the main chemical composition, unlike impurity-based colors.</div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        window.addEventListener('resize', () => {
+            // Nothing needed here for this static table layout
+        });
+    </script>
+</body>
+</html>
